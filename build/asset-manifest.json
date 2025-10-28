@@ -1,0 +1,16 @@
+{
+  "files": {
+    "main.css": "/static/css/main.0ed75177.css",
+    "main.js": "/static/js/main.06a7eb58.js",
+    "static/js/453.eb570f4f.chunk.js": "/static/js/453.eb570f4f.chunk.js",
+    "static/media/ok-background.jpg": "/static/media/ok-background.3a15cbd1a7a272d16e00.jpg",
+    "index.html": "/index.html",
+    "main.0ed75177.css.map": "/static/css/main.0ed75177.css.map",
+    "main.06a7eb58.js.map": "/static/js/main.06a7eb58.js.map",
+    "453.eb570f4f.chunk.js.map": "/static/js/453.eb570f4f.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.0ed75177.css",
+    "static/js/main.06a7eb58.js"
+  ]
+}
